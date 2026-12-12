@@ -30,14 +30,14 @@
       tracked.searchParams.set('utm_campaign', 'rate_floor_organic');
       tracked.searchParams.set('utm_content', product === 'free' ? 'free_calculator' : 'paid_toolkit');
       el.setAttribute('href', tracked.toString());
-      el.textContent = product === 'free' ? 'Download free calculator ↗' : 'Get The Rate Floor — $19 ↗';
+      el.textContent = product === 'free' ? 'Download free calculator ↗' : 'Get The Rate Floor — $39 ↗';
     } else {
       el.removeAttribute('href');
       el.setAttribute('role', 'link');
       el.setAttribute('aria-disabled', 'true');
       el.setAttribute('tabindex', '-1');
       el.classList.add('button-disabled');
-      el.textContent = product === 'free' ? 'Free download coming soon' : '$19 kit coming soon';
+      el.textContent = product === 'free' ? 'Free download coming soon' : '$39 kit coming soon';
     }
   });
   document.querySelectorAll('[data-contact-email]').forEach(el => {
