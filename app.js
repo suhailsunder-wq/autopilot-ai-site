@@ -27,8 +27,8 @@
       const tracked = new URL(url);
       tracked.searchParams.set('utm_source', 'autopilotai');
       tracked.searchParams.set('utm_medium', 'website');
-      tracked.searchParams.set('utm_campaign', 'rate_floor_organic');
-      tracked.searchParams.set('utm_content', product === 'free' ? 'free_calculator' : 'paid_toolkit');
+      tracked.searchParams.set('utm_campaign', el.dataset.utmCampaign || 'rate_floor_organic');
+      tracked.searchParams.set('utm_content', el.dataset.utmContent || (product === 'free' ? 'free_calculator' : 'paid_toolkit'));
       el.setAttribute('href', tracked.toString());
       el.textContent = product === 'free' ? 'Download free calculator ↗' : 'Get The Rate Floor — $39 ↗';
     } else {
